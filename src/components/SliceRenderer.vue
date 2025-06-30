@@ -1,5 +1,5 @@
 <template>
-    <pboml-parser v-if="showParser" standalone :payload="payload"></pboml-parser>
+    <pboml-parser v-if="showParser" standalone :payload="payload" :language="$root.language"></pboml-parser>
 </template>
 <script>
 

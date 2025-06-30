@@ -1,5 +1,5 @@
 <template>
-    <figure class="border-2 border-gray-300 rounded shadow" :id="slice.payload">
+    <figure class="border-2 border-gray-300 rounded-sm shadow-sm" :id="slice.payload">
 
         <figcaption class="flex flex-col p-4 bg-gray-300 text-gray-900">
             <h3 class="text-2xl font-thin">{{ slice.name[$root.language] }}</h3>
@@ -9,7 +9,7 @@
 
         <div v-if="slicePayload" class="grid grid-cols-3">
 
-            <div class="bg-sky-100  p-4 border-r-2 border-gray-300">
+            <div class="bg-purple-50  p-4 border-r-2 border-gray-300">
                 <CodeEditor v-model="slicePayload" mode="yaml"></CodeEditor>
             </div>
 
