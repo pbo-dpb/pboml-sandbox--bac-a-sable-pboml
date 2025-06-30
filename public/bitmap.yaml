@@ -1,0 +1,28 @@
+pboml:
+  version: 1.0.0
+slices:
+  - type: bitmap
+    content:
+      en: >-
+        /bitmaps/original.png
+      fr: >-
+        /bitmaps/original.png
+    thumbnails:
+      en:
+        sm_1x_webp: >-
+          /bitmaps/sm_1x_webp.webp
+        sm_2x_webp: >-
+          /bitmaps/sm_2x_webp.webp
+        sm_2x_png: >-
+          /bitmaps/sm_2x_png.png
+        lg_1x_png: >-
+          /bitmaps/lg_1x_png.png
+      fr:
+        sm_1x_png: >-
+          /bitmaps/sm_1x_png.png
+        sm_2x_webp: >-
+          /bitmaps/sm_2x_webp.webp
+        sm_2x_png: >-
+          /bitmaps/sm_2x_png.png
+        lg_1x_webp: >-
+          /bitmaps/lg_1x_webp.webp

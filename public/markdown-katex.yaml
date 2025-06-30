@@ -1,0 +1,8 @@
+pboml:
+    version: 1.0.0
+slices:
+    -   type: markdown
+        label: {  }
+        content:
+            en: "Mathematical expressions can be inserted inline $x_1 + \\dots + x_n$ or as a block:\n\n$$d(\\text{Stock}_t) = \\beta_1 \\cdot \\text{Starts}_{t-1} + \\beta_2 \\cdot \\text{Starts}_{t-2} + \\beta_3 \\cdot \\text{Starts}_{t-3}$$\n\nA list of supported functions can be found in the [KaTeX documentation](https://katex.org/docs/supported)."
+            fr: "Les expressions mathématiques peuvent être insérées en ligne $x_1 + \\dots + x_n$ ou sous forme de bloc:\n\n$$d(\\text{Parc}_t) = \\beta_1 \\cdot \\text{Mises\\ en\\ chantier}_{t-1} + \\beta_2 \\cdot \\text{Mises\\ en\\ chantier}_{t-2} + \\beta_3 \\cdot \\text{Mises\\ en\\ chantier}_{t-3}$$\n\nUne liste des fonctions supportées peut être trouvée dans la [documentation de KaTeX](https://katex.org/docs/supported)."

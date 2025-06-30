@@ -12,6 +12,17 @@
     },
     {
         "name": {
+            "en": "Markdown with KaTeX",
+            "fr": "Markdown avec KaTeX"
+        },
+        "description": {
+            "en": "A block of text formatted with the markdown language and KaTeX for mathematical expressions.",
+            "fr": "Un bloc de texte formaté avec le langage markdown et KaTeX pour les expressions mathématiques."
+        },
+        "payload": "markdown-katex.yaml"
+    },
+    {
+        "name": {
             "en": "Table",
             "fr": "Tableau"
         },
@@ -64,5 +75,27 @@
             "fr": "La représentation visuelle de données tabulaires."
         },
         "payload": "datatable-chart.yaml"
+    },
+    {
+        "name": {
+            "en": "SVG (vector image)",
+            "fr": "SVG (image vectorielle)"
+        },
+        "description": {
+            "en": "Visual representation of vector graphics.",
+            "fr": "La représentation visuelle de graphiques vectoriels."
+        },
+        "payload": "svg.yaml"
+    },
+    {
+        "name": {
+            "en": "Bitmap",
+            "fr": "Image en mode point"
+        },
+        "description": {
+            "en": "A bitmap image with multiple resolutions.",
+            "fr": "Une image en mode point (matricielle) avec plusieurs résolutions."
+        },
+        "payload": "bitmap.yaml"
     }
 ]
