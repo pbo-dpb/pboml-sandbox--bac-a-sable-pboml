@@ -15,7 +15,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.11",
     "@vitejs/plugin-vue": "^6",
-    "postcss": "^8.4.35",
+    "postcss": "^8.5.25",
     "tailwindcss": "^4.1.11",
     "vite": "^7.0.0"
   }
